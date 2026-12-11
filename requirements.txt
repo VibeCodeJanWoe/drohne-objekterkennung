@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+torch
+transformers
+sentencepiece
+protobuf
+# optional, je nach Rechner:
+# openvino                 # schneller auf Intel-Prozessoren (--openvino)
+# tensorrt onnx onnxslim   # schneller auf NVIDIA-GPUs (--tensorrt)

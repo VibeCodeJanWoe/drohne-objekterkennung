@@ -1,0 +1,33 @@
+# Modelle (werden automatisch geladen oder sind zu groß) – der Klassifikator ist bewusst enthalten
+*.pt
+!waffen_klassifikator.pt
+*.ts
+*.engine
+*.onnx
+*_openvino_model/
+
+# Daten und Ergebnisse
+aufnahmen/
+eigene_daten/
+datensatz_klassifikator/
+datensatz_detektor/
+waffen_cls/
+waffen_yoloe_ds/
+hintergruende/
+OD-WeaponDetection*/
+runs/
+runs_waffen/
+fluege/
+live/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
